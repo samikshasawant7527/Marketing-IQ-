@@ -1,0 +1,11 @@
+Session_ID,Campaign,Customer_ID,Device,Visit_Date
+S101,Summer Sale,C01,Mobile,2026-09-01
+S102,Festive Offers,C02,Desktop,2026-09-02
+S103,Brand Awareness,C03,Mobile,2026-09-03
+S104,New Product Launch,C04,Tablet,2026-09-04
+S105,Diwali Special,C05,Desktop,2026-09-05
+S106,Summer Sale,C01,Mobile,2026-09-06
+S107,Festive Offers,C06,Tablet,2026-09-07
+S108,Brand Awareness,C07,Mobile,2026-09-08
+S109,New Product Launch,C08,Desktop,2026-09-09
+S110,Diwali Special,C09,Mobile,2026-09-10

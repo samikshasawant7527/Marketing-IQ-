@@ -1,0 +1,24 @@
+.env
+.streamlit/secrets.toml
+venv/
+__pycache__/
+*.py[cod]
+*.orig
+.pytest_cache/
+# Ignore backup files
+backups/
+
+# Ignore virtual environment
+venv/
+.venv/
+
+# Ignore Python cache
+__pycache__/
+*.py[cod]
+
+# Ignore environment secrets
+.env
+.env.*
+
+# Allow safe example file
+!.env.example

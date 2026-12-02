@@ -1,0 +1,11 @@
+Touchpoint_ID,Campaign,Customer_ID,Interaction,Platform,Touchpoint_Date
+T101,Summer Sale,C01,Click,Google Ads,2026-09-01
+T102,Festive Offers,C01,Click,Facebook Ads,2026-09-06
+T103,Festive Offers,C02,View,Facebook Ads,2026-09-02
+T104,Brand Awareness,C03,Click,Instagram Ads,2026-09-03
+T105,New Product Launch,C04,Click,Google Ads,2026-09-04
+T106,Diwali Special,C05,View,Facebook Ads,2026-09-05
+T107,Festive Offers,C06,Click,Facebook Ads,2026-09-07
+T108,Brand Awareness,C07,Click,Instagram Ads,2026-09-08
+T109,New Product Launch,C08,View,Google Ads,2026-09-09
+T110,Diwali Special,C09,Click,Facebook Ads,2026-09-10
